@@ -1,4 +1,5 @@
 #Retail Sales Data Analysis and Business Insights
+
 An end-to-end data analytics project that uses **Python** for data cleaning and exploratory analysis and **Power BI** for interactive dashboards, to understand retail sales performance, customer behaviour and product trends.
 
 ##1. Project Overview
