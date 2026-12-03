@@ -1,12 +1,12 @@
-#Retail Sales Data Analysis and Business Insights
+# Retail Sales Data Analysis and Business Insights
 
 An end-to-end data analytics project that uses **Python** for data cleaning and exploratory analysis and **Power BI** for interactive dashboards, to understand retail sales performance, customer behaviour and product trends.
 
-##1. Project Overview
+## 1. Project Overview
 
 This project focuses on analyzing retail sales data to understand sales performance, customer purchasing behavior, product trends, and business insights. Python is used for data cleaning, preprocessing, and exploratory data analysis (EDA), while Power BI is used to create interactive dashboards and visualizations.
 
-##2. Project Objective
+## 2. Project Objective
 
      To analyze retail sales performance.
 
@@ -18,12 +18,12 @@ This project focuses on analyzing retail sales data to understand sales performa
 
      To provide meaningful insights for better business decisions.
 
-##3. Domain
+## 3. Domain
 
     Retail / Sales Analytics
     Focus areas: sales performance, customer behaviour, product performance and regional analysis.
 
-##4. Dataset Information
+## 4. Dataset Information
 - **Source:** Hugging Face (the CSV file is hosted in this repository): [Raw dataset](https://raw.githubusercontent.com/Gokila-ila/Retail_Sales_Data_Analysis_and_Business_Insights/refs/heads/main/Retail%20Sales%20Data%20Analysis%20and%20Business%20Insights_Raw_Dataset.csv)
 - **Size:** 15,786 rows × 29 columns.
 - **Period:** orders placed between 2023 and 2025.
@@ -65,7 +65,7 @@ This project focuses on analyzing retail sales data to understand sales performa
                    Day_type-Indicates whether the order was placed on a weekday or weekend
                    Age_group-Customer age classification into different groups.
 
-##5. Tools and Technologies Used
+## 5. Tools and Technologies Used
 - **Python** – data cleaning, preprocessing, exploratory data analysis and visualization.
 - **Google Colab** – writing and running the Python code in notebooks.
 - **Pandas** – data manipulation, group-by summaries and analysis.
@@ -74,7 +74,7 @@ This project focuses on analyzing retail sales data to understand sales performa
 - **Seaborn** – statistical charts (histogram, count plot, box plot, bar plot, scatter plot, heatmap).
 - **Power BI** – interactive dashboard creation and data visualization.
 
-##6. Project Workflow
+## 6. Project Workflow
 
 1. **Dataset collection** – loaded the raw CSV (15,786 rows × 29 columns) into Pandas.
 2. **Initial EDA** – checked head, tail, shape, data types, summary statistics, missing values and duplicates.
@@ -85,7 +85,7 @@ This project focuses on analyzing retail sales data to understand sales performa
 7. **Business insights and conclusion** – summarised findings and recommendations.
 
 
-##7. Data Cleaning and Preprocessing
+## 7. Data Cleaning and Preprocessing
 
    
 **Identifying missing values**
@@ -118,7 +118,7 @@ This project focuses on analyzing retail sales data to understand sales performa
 - Cleaned dataset exported as `Cleaned_Dataset.csv` and used for the Power BI dashboards.
 
 
-##8. Exploratory Data Analysis (EDA)
+## 8. Exploratory Data Analysis (EDA)
 
 - **Univariate analysis:** customer age distribution (histogram), transactions by product category (count plot), total sales amount (box plot).
 - **Bivariate analysis:** product category vs total sales (bar plot), payment method usage (count plot), quantity vs total amount (scatter plot), monthly sales trend (line plot).
@@ -127,7 +127,7 @@ This project focuses on analyzing retail sales data to understand sales performa
 - Every chart is followed by an interpretation and a business insight.
 
 
-##9. Key Insights
+## 9. Key Insights
 Total sales across 15,598 transactions: **about 58.59 million** (in the dataset's currency units).
 
 **Category performance**
@@ -180,7 +180,7 @@ Total sales across 15,598 transactions: **about 58.59 million** (in the dataset'
 
 
 
-##11. Author
+## 11. Author
 
 **Gokila A** – Entry-level Data Analyst
 
